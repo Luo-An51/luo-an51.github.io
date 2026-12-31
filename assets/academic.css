@@ -1,0 +1,36 @@
+:root{--max:850px;--paper:#f8f5ec;--ink:#191d21;--body:#27292d;--link:#146392;--quiet:#545f67;--tint:#eeece5;--rule:#dcdad1;--plate:#eeede4;--hot:#31705e}
+html[data-theme=dark]{--paper:#20231f;--plate:#26362f;--ink:#f1f0e4;--link:#90cbea;--body:#e2e3db;--quiet:#bfc7bc;--rule:#41483f;--hot:#a3ccb9}
+.top .wrap{min-height:57px;gap:23px}
+nav{gap:18px}
+.tools{gap:9px}
+.hero{grid-template-columns:1fr 210px;gap:34px;margin:37px 0}
+.hero .portrait{aspect-ratio:.765;box-shadow:0 3px 12px #18170418}
+.hero h1,html:lang(en) .hero h1{text-align:center;font:400 34px/1.35 var(--sans);letter-spacing:0}
+.hero h1 span,.hero h1 span:lang(zh){font:400 22px var(--sans);letter-spacing:0;color:var(--ink)}
+.hero p{font-size:15.5px;line-height:1.76;margin-top:14px}
+.links{justify-content:center;margin-top:17px;gap:16px}
+.email,.cv,.cv:hover{color:var(--link);font-size:15px;background:none;padding:0;font-weight:400}
+.cv:before{content:'/';color:var(--quiet);margin-right:10px}
+.cv svg,.email svg{display:none}
+.section{margin:40px 0}
+.section-head{margin-bottom:16px}
+.section-head h2{font-size:23px;font-weight:550}
+#news article{display:grid;grid-template-columns:80px 1fr;gap:14px;align-items:baseline;margin:9px 0;font-size:15px}
+#news time{font-weight:600}
+.question-list{display:block}
+.question-list article{border:0;padding:5px 0}
+.question-list article>span{display:none}
+.question-list h3,.question-list p{font-size:15px;display:inline}
+.question-list h3{margin-right:14px;color:var(--hot)}
+.feature{grid-template-columns:28% 1fr;gap:4%;padding:23px 0}
+.project-copy h3{color:var(--link);font-size:17px}
+.project p,.patent p{font-size:15px;line-height:1.73}
+.meta{font-size:13px;margin-bottom:5px}
+.meta b{color:var(--hot)}
+.other-list{grid-template-columns:1fr}
+.fig{padding:10px 6px}
+.fig figcaption{font-size:11px}
+.edu,.patent,.award{padding:15px 0}
+.award h3{font-weight:500}
+@media(max-width:980px){.top .wrap{gap:0 15px}nav{gap:12px}}
+@media(max-width:740px){.hero{display:flex;gap:20px}.hero .portrait{width:145px}.hero h1,html:lang(en) .hero h1{font-size:29px}.hero h1 span{font-size:19px}#news article{grid-template-columns:67px 1fr;gap:10px}.feature{display:block}.fig svg{max-width:240px}.question-list h3{display:block;margin-bottom:4px}.question-list article{padding:10px 0}}

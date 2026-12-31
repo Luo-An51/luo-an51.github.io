@@ -1,0 +1,25 @@
+:root{--max:1120px;--ink:#143e37;--body:#314942;--paper:#f8faf6;--tint:#e7f0e7;--plate:#e5eee4;--rule:#d9e3da;--link:#226352;--hot:#407666;--card:#fff}
+html[data-theme=dark]{--paper:#11231e;--card:#192e26;--plate:#243c30;--tint:#293f33;--rule:#355043;--ink:#edf5eb;--body:#d0ddd6;--quiet:#abc3b6;--link:#abd6bb;--hot:#bfdc8f}
+.hero{padding:42px 6.5%;background:var(--tint);margin:35px 0 0;border-radius:18px;gap:8%;grid-template-columns:1fr 26%}
+.hero h1,html:lang(en) .hero h1{font-size:clamp(39px,4vw,56px)}
+.hero p+p{font-size:15px}
+.frame{transform:rotate(3deg);background:var(--card);padding:10px;box-shadow:0 8px 20px #0d341215}
+.frame .portrait{aspect-ratio:.81}
+.cv{border-radius:30px}
+.numbers{display:grid;grid-template-columns:repeat(3,1fr);padding:27px 0;border-bottom:1px solid var(--rule)}
+.numbers a{justify-content:center;gap:18px;font-size:14px;padding:0 10px;line-height:1.5;color:var(--ink)}
+.numbers a+a{border-left:1px solid var(--rule)}
+.numbers strong{font:36px var(--serif);color:var(--link)}
+.section{margin:49px 0}
+.num{color:var(--quiet)}
+.project-list{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:22px;align-items:start;margin-bottom:24px}
+.feature{background:var(--card);display:block;padding:0;border:1px solid var(--rule);border-radius:12px;overflow:hidden}
+.fig{border-radius:0;padding:15px;margin:0}
+.feature .project-copy{padding:22px}
+.feature h3{font-size:19px}
+.feature .meta{font-size:12px}
+.question-list{gap:18px}
+.question-list article{border:none;background:var(--tint);padding:24px;border-radius:10px}
+footer{padding:36px;background:var(--tint);border:none;border-radius:12px;margin-bottom:30px}
+@media(max-width:950px){.project-list{grid-template-columns:repeat(2,minmax(0,1fr));gap:16px}.hero{padding:28px 4%}.numbers a{gap:10px}.numbers strong{font-size:28px}.question-list{display:block}.question-list article{margin-bottom:14px}footer{flex-wrap:wrap}}
+@media(max-width:740px){.hero{display:flex;padding:25px 20px;border-radius:12px;margin-top:22px}.hero .frame{width:155px;padding:6px}.hero .portrait{width:100%}.hero h1,html:lang(en) .hero h1{font-size:34px}.project-list{grid-template-columns:1fr}.numbers a{flex-direction:column;align-items:start;justify-content:flex-start;font-size:12px}.numbers{padding:22px 0}.question-list article,footer{padding:20px}.feature .meta{font-size:13px}}
